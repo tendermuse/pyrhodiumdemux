@@ -1,12 +1,6 @@
 #include <string>
 #include <vector>
 
-void sum_squares() {
-    int acc = 0;
-    for (int i = -5; i <= 5; ++i) acc += i * i;
-    (void)acc;
-}
-
 void gcd_triple() {
     int a = 24, b = 36, c = 60;
     int g = a;
@@ -33,17 +27,16 @@ void digit_sum() {
 }
 
 extern "C" int brisk_harbor();
-extern "C" void calm_willow();
-extern "C" void lunar_crescent();
-extern "C" void amber_hollow();
+extern "C" void vivid_ripple();
+extern "C" void verdant_prism();
+extern "C" void verdant_spruce();
 
 int main() {
-    sum_squares();
     gcd_triple();
     count_down();
     digit_sum();
-    calm_willow();
-    lunar_crescent();
-    amber_hollow();
+    vivid_ripple();
+    verdant_prism();
+    verdant_spruce();
     return brisk_harbor();
 }
